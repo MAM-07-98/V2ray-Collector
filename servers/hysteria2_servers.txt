@@ -1,3 +1,4 @@
 hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000/?sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#[🇰🇷]t.me/ConfigsHub
-hysteria2://Cqx5aT9Zux@185.200.199.179:54706/?sni=185.200.199.179#[🇳🇱]t.me/ConfigsHub
 hysteria2://CyG0RFxMjzs41uQD4OLuHQ%3D%3D@150.230.229.100:20000/?sni=hy2-br2.whuiy.xyz&obfs=salamander&obfs-password=CyG0RFxMjzs41uQD4OLuHQ%3D%3D#[🇧🇷]t.me/ConfigsHub
+hysteria2://42b71959b54440d0eabea97516ceacb7e0722c89ccf27539c1e6fb55a658c117@172.232.214.24:31443?#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%C2%B7%20Milan%20%40UCIRANIR
+hysteria2://b30a65eb02a5574777e74d752169bfcdbbde5da18317119f12d2f8404cd31e01@172.232.136.76:31443?#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%C2%B7%20Stockholm%20%40UCIRANIR
