@@ -1,0 +1,2 @@
+hysteria2://nwd563pa1544tp45@13.49.210.251:2089?alpn=h3&obfs=salamander&obfs-password=bwoy5a5gcxwcdmwk&security=tls&sni=#%F0%9F%87%B8%F0%9F%87%AA234596%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://nwd563pa1544tp45@13.49.210.251:2089?alpn=h3&obfs=salamander&obfs-password=bwoy5a5gcxwcdmwk&security=tls&sni=#hamedhp7-vip7
