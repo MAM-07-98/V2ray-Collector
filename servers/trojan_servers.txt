@@ -1,3 +1,2 @@
 trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?security=tls&sni=space.byu.id.yxls.eu.cc&insecure=0&allowInsecure=0&type=ws&host=space.byu.id.yxls.eu.cc&path=%2Fus-gllc@ThePackageCom#[🇨🇦]t.me/ConfigsHub
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@lingering-fire-1fe9.vpnetwork3567.workers.dev:443?path=%2F&security=tls&alpn=http%2F1.1&insecure=0&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&fp=edge&type=ws&allowInsecure=0&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev#[🇨🇦]t.me/ConfigsHub
 trojan://djhpipsfdibpiprq@13.49.210.251:2087?alpn=http%2F1.1&fp=chrome&host=&path=%2Fcn4zh&security=tls&sni=&type=ws#[🇸🇪]t.me/ConfigsHub
