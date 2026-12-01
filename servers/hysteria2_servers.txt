@@ -1,1 +1,2 @@
-hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&obfs-password=ovhugc2itg9w5jyx&insecure=0&sni=dash.mahdighofran.xyz#%40nekopingbot_53046%20%F0%9F%8C%8D%20%E2%9A%A1%EF%B8%8F
+hysteria2://yRty8lNKfoHi9ASEcv9wWN52vchlUmi4DwhV3nLLk5E@31.58.171.115:443?alpn=h3&auth=yRty8lNKfoHi9ASEcv9wWN52vchlUmi4DwhV3nLLk5E&insecure=1&obfs=salamander&obfs-password=u7O1AmeRcR_oogJzlY3HnVddMwdx-0oo&sni=31.58.171.115#[🇱🇻]t.me/ConfigsHub
+hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@13.143.133.204:443/?sni=node.unlocknet.store#%F0%9F%87%A9%F0%9F%87%AA235186%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
