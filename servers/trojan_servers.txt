@@ -1,2 +1,1 @@
 trojan://479a026c-03d0-4bd7-895b-146fc645cc58@104.17.3.81:443?type=ws&path=%2Ftrojanws&host=do3.srpcom.cloud&security=tls&sni=do3.srpcom.cloud&allowInsecure=1#[🇨🇦]t.me/ConfigsHub
-trojan://DLL_fpOoNooxxhdFHzLzubIdKWR44C1o@sevira.helpower.ir:31211?security=tls&type=tcp&headerType=none&sni=sevira.helpower.ir&fp=chrome&alpn=h2%2Chttp%2F1.1#[🇮🇷]t.me/ConfigsHub
