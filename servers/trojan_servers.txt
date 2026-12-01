@@ -1,3 +1,3 @@
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.203:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0#[🇪🇸]t.me/ConfigsHub
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=a7x2a06a22.boredgamings.xyz#[🇺🇸]t.me/ConfigsHub
 trojan://Mitivpn@151.101.110.219:443?path=%2Fde&security=tls&alpn=http%2F1.1&insecure=0&host=3-mitivpn.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=global.fastly.com#[🇺🇸]t.me/ConfigsHub
 trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?security=tls&alpn=h2&insecure=1&type=grpc&serviceName=trgrpc&allowInsecure=1&sni=msl-fl-100.marshonet.store#[🇷🇺]t.me/ConfigsHub
