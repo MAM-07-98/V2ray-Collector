@@ -1,4 +1,2 @@
-hysteria2://8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6@23.94.78.254:443/?insecure=1&sni=dl2.yuanshicheng.com#%40nekopingbot_53710%20%F0%9F%8C%8D%20%E2%9A%A1%EF%B8%8F
-hysteria2://d088405a-7e24-48c7-851d-5a4b48aa9e2e@asb.arlozhang.qzz.io:34473/?sni=asb.arlozhang.qzz.io#%40nekopingbot_53725%20%F0%9F%8C%8D%20%E2%9A%A1%EF%B8%8F
 hysteria2://vpNJey@179.61.138.145:36264?security=tls&insecure=0&sni=de2.jey.cc.cd#%F0%9F%87%A9%F0%9F%87%AA235605%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://vpNJey@179.61.138.145:36264?security=tls&insecure=0&sni=de2.jey.cc.cd#DE%20%F0%9F%87%A9%F0%9F%87%AA%2083%20%7C%20%40silence_evan%20%7C%20%20
