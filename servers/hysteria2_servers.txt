@@ -1,10 +1,10 @@
-hysteria2://yRty8lNKfoHi9ASEcv9wWN52vchlUmi4DwhV3nLLk5E@31.58.171.115:443?alpn=h3&auth=yRty8lNKfoHi9ASEcv9wWN52vchlUmi4DwhV3nLLk5E&insecure=1&obfs=salamander&obfs-password=u7O1AmeRcR_oogJzlY3HnVddMwdx-0oo&sni=31.58.171.115#[🇱🇻]t.me/ConfigsHub
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24403?security=tls&insecure=0&sni=docs.blog-forme.ru#%F0%9F%93%B233%40ConfigV2RayNG
-hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@13.143.133.204:443/?sni=node.unlocknet.store#%F0%9F%87%A9%F0%9F%87%AA235186%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&obfs-password=ovhugc2itg9w5jyx&insecure=0&sni=dash.mahdighofran.xyz#%40v2ray_phoenix
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?security=tls&insecure=0&sni=mother-earth.fyi#%F0%9F%93%B24%40ConfigV2RayNG
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?security=tls&insecure=0&sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA235247%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?security=tls&insecure=0&sni=mother-earth.fyi#%F0%9F%93%B29%40ConfigV2RayNG
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?security=tls&insecure=0&sni=mother-earth.fyi#%F0%9F%93%B261%40ConfigV2RayNG
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?security=tls&insecure=0&sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA235248%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?security=tls&insecure=0&sni=mother-earth.fyi#%F0%9F%93%B213%40ConfigV2RayNG
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?security=tls&insecure=1&sni=127.0.0.1#%F0%9F%87%A6%F0%9F%87%AA235239%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?security=tls&insecure=1&sni=127.0.0.1#%F0%9F%93%B212%40ConfigV2RayNG
