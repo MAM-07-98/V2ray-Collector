@@ -1,0 +1,1 @@
+trojan://i4bZdOpk05PtK4NdNfhmk7FsJWnz1SPt@sevira.helpower.ir:31211?security=tls&type=tcp&headerType=none&sni=sevira.helpower.ir&fp=chrome&alpn=h2%2Chttp%2F1.1#[🇹🇷]t.me/ConfigsHub
