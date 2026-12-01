@@ -1,1 +1,1 @@
-trojan://5416ef6f-b8e5-48e9-87e4-3d5649b2e3e0@us-1.gsafevpnapi.com:44370?sni=www.yahoo.com#[🇺🇸]t.me/ConfigsHub
+trojan://DrkmVMu9_fajjtWNzEPBfX-vcSMqtzQQ@w102.way-net.ru:443?path=%2Ftrws&security=tls&alpn=h2&insecure=0&fp=edge&type=ws&allowInsecure=0&sni=w102.way-net.ru#[🇵🇱]t.me/ConfigsHub
