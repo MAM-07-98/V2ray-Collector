@@ -1,0 +1,2 @@
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.203:443#[🇪🇸]t.me/ConfigsHub
+trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?allowInsecure=1&sni=msl-fl-100.marshonet.store&alpn=h2&type=grpc&serviceName=trgrpc#[🇷🇺]t.me/ConfigsHub
