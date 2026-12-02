@@ -1,0 +1,1 @@
+trojan://50414e45-4c5f-5a45-5553-303db41752fe@dmz5wheeu21s.dzzz5penu56s.workers.dev:443?path=%2Fstream%2FPANEL_ZEUS%2F303db41752fe&security=tls&insecure=0&host=dmz5wheeu21s.dzzz5penu56s.workers.dev&type=ws&allowInsecure=0&sni=dmz5wheeu21s.dzzz5penu56s.workers.dev#[🇺🇸]t.me/ConfigsHub
