@@ -1,2 +1,1 @@
 trojan://MITIVPN@openai.com:443?path=%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%3DU-S-a&security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&host=my-usjca-ohl.App-CloUd.IR&fp=chrome&type=ws&allowInsecure=0&sni=UsAba-bUbks.App-CloUd.IR#[🇺🇸]t.me/ConfigsHub
-trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?sni=msl-fl-100.marshonet.store&type=grpc&allowInsecure=1&serviceName=trgrpc#[🇷🇺]t.me/ConfigsHub
