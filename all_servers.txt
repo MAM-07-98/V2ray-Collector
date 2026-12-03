@@ -1,3 +1,5 @@
+vless://52406fc7-b008-4985-8de1-4bc43b2b873a@hw7.jirjirakirani.com:993?path=%2F&security=tls&encryption=none&insecure=0&host=hw7.jirjirakirani.com.&type=ws&allowInsecure=0&sni=hw7.jirjirakirani.com.#[🇩🇪]t.me/ConfigsHub
+vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@89.124.92.143:443?security=reality&type=tcp&packetEncoding=xudp&sni=gpuger1.inboxlv.app&fp=ios&flow=xtls-rprx-vision&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&encryption=none#[🇳🇱]t.me/ConfigsHub
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.10:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#[🇫🇷]t.me/ConfigsHub
 vless://c9fd0fb1-8251-4106-b09a-f4b426736f67@137.184.218.169:36925?security=reality&encryption=none&pbk=lJ9INPpO4rdnm2Tek_yg0PGFyUrBB6MoKyvqt_Mfqm0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com#[🇺🇸]t.me/ConfigsHub
 vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de01.dynv6.net:443?security=reality&encryption=none&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=tradingview.com&sid=8f3c6e2a1b5d4f09#[🏁]t.me/ConfigsHub
@@ -116,5 +118,3 @@ vless://50a87e21-f0e2-4b53-a787-91adfe748f63@144.31.166.72:443?sni=gemsubbgem.wo
 vless://dd2525ab-e5b7-58c4-a9b4-511100000001@cloudflare.dev:443?security=tls&type=ws&host=xtdp.akaram-5624-cba.workers.dev&sni=xtdp.akaram-5624-cba.workers.dev&fp=chrome#[🇺🇸]t.me/ConfigsHub
 vless://d73e3cdc-a80b-4e73-a11b-cc467d7a84f8@45.88.176.223:443?mode=auto&path=%2Fmedia%2Fe1c76c&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=m.yourvibe.my#[🇷🇺]t.me/ConfigsHub
 vless://55b3fd10-3658-40a2-8951-ec90932d1d30@172.64.155.209:8443?security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=sinavm2.soft10.ir#[🇺🇸]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.29.60:5555#[🇯🇵]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.132.94:5555#[🇯🇵]t.me/ConfigsHub
