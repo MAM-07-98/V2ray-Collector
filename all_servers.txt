@@ -1,3 +1,5 @@
+vless://93421514-e1c2-4e8d-994c-d2f274e2e35f@xray2-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com#[🇺🇸]t.me/ConfigsHub
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#[🇳🇱]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#[🇮🇹]t.me/ConfigsHub
 trojan://Mitivpn@151.101.110.219:443?path=%2Fde&security=tls&alpn=http%2F1.1&insecure=0&host=3-mitivpn.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=global.fastly.com#[🇺🇸]t.me/ConfigsHub
 vless://93e81c90-4691-4007-85d1-1f04706f0da3@static.195.102.98.91.clients.your-server.de:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.244.172.31.2.clients.your-server.de#[🇩🇪]t.me/ConfigsHub
@@ -116,5 +118,3 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://917e3720-2a0f-4197-7f1f-afbfd798c0ee@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws#[🇹🇷]t.me/ConfigsHub
 vless://3a28b401-2b8b-4567-b1ff-ab25f146902d@ir7.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=f88610dd#[🇮🇷]t.me/ConfigsHub
 vless://078557a1-0168-4a1e-b37b-cf050a9f414c@node-msk2.111500.xyz:443?security=reality&encryption=none&pbk=UsIT-zjeviusx9Av1bItm6yZiZCW56J1P1zvoQAOpU0&headerType=none&fp=firefox&type=tcp&sni=iv.kommersant.ru&sid=0123456789abcdef#[🇳🇱]t.me/ConfigsHub
-vless://0155684b-86be-47cd-a90a-74d8d04b2eb8@196.240.125.19:8443?insecure=0&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b0f7c62.vmagnum.win&encryption=none&security=tls&type=tcp&fp=firefox&headerType=none#[🇷🇺]t.me/ConfigsHub
-vless://bb9a494e-1f2b-4b05-b8dc-3625a22ac29f@153.56.231.102:443?flow=xtls-rprx-vision&type=tcp&encryption=none&spx=%2F&sid=5ecabf5e44ce3b0f&pbk=GBaL4fKf6KafZIOJ7Zxn9XWkGvgNTA536OvNmHmCIn0&fp=qq&sni=www.paperandpaths.eu&headerType=none&security=reality#[🇩🇪]t.me/ConfigsHub
