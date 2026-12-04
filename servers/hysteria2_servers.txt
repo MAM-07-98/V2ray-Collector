@@ -1,1 +1,2 @@
 hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443/?sni=49.12.106.247&alpn=h3&obfs=salamander&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&insecure=0#HY2%20%7C%20MCI%20%2B%20Irancell%20%7C%20Trial
+hysteria2://vPNJey@#%F0%9F%8C%8D237531%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
