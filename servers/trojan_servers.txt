@@ -1,2 +1,1 @@
 trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?security=tls&sni=space.byu.id.yxls.eu.cc&insecure=0&allowInsecure=0&type=ws&host=space.byu.id.yxls.eu.cc&path=%2Fus-gllc@ThePackageCom#[🇺🇸]t.me/ConfigsHub
-trojan://82a1c880-a864-4966-9cdd-d606ef82a83b@sclass-01.catcat321.com:20123?sni=hk.catxstar.com#[🇩🇪]t.me/ConfigsHub
