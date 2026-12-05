@@ -3,3 +3,4 @@ hysteria2://ai8f50xzr51p6qwn@itxa1poj.zibayeman.com:31229?security=tls&obfs=sala
 hysteria2://b8e72dea-29f0-41a5-94b0-b2be79085a67@135.126.21.63:443/?sni=berlin.stopurban.ru#%F0%9F%87%A9%F0%9F%87%AA238125%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://dongtaiwang.com@#%F0%9F%8C%8D238122%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160/?insecure=1&sni=www.bing.com#%F0%9F%87%AE%F0%9F%87%B1238133%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?security=tls&obfs=salamander&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&insecure=0&sni=49.12.106.247#@MigMigVPNSHOP
