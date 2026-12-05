@@ -1,2 +1,1 @@
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.155:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=indyourperfectremotetechjobfromthecomfortofhome.com#[🇳🇱]t.me/ConfigsHub
-trojan://bkod2kzcke1rgm5u@56.228.1.76:8054?security=reality&sni=buckeye-retail-website.amazon.com&fp=chrome&pbk=T9l8xlAjRTy72m7bbShqA5NoTFCowLSlKvmhJ0vPNCA&sid=1598c008351ca0&spx=%2F789d15394eb3cda&type=tcp&headerType=none#[🇸🇪]t.me/ConfigsHub
