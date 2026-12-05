@@ -1,1 +1,2 @@
+hysteria2://528960151dfb61782dc3b2181dbf572340df6fd233c2a143@69.8.139.88:32443?obfs=salamander&obfs-password=88cf97ba4f9d4f05f51eda4b551424c7&sni=tw.cyh777.top#[🇹🇼]t.me/ConfigsHub
 hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?security=tls&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&insecure=0&sni=nas.aizhzo.com#%F0%9F%87%AD%F0%9F%87%B0237720%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
