@@ -44,6 +44,7 @@ vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@188.114.98.0:8080?encryption=none&t
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.86:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#[🇺🇸]t.me/ConfigsHub
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.132.107:35546?security=none&encryption=none&headerType=none&type=tcp#[🇺🇸]t.me/ConfigsHub
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=none&encryption=none&headerType=none&type=tcp#[🇺🇸]t.me/ConfigsHub
+vless://9d464bfa-c8b2-4a4f-9bf7-9ec31b339b67@varzesh.com.tiket.paxaro.ir:4433?encryption=none&headerType=http&host=play.google.com&path=/&security=none&type=tcp#[🇳🇱]t.me/ConfigsHub
 vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&allowInsecure=0&sni=slotsecondary.cleanfoodshop.org#[🇩🇪]t.me/ConfigsHub
 vless://a66b77b6-b8dd-46f4-a652-78cdeaa4e73e@216.86.71.49:48820?encryption=none&security=none&type=tcp#[🇩🇪]t.me/ConfigsHub
 vless://a9c9efca-446f-4802-a63a-a1f991111d4e@136.148.77.240:443?security=reality&encryption=none&pbk=0_FWbcTe6tvBuSZ7_7PrMaNmg44a8VxYRXPKjZuERwQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=45.kiska.lol&sid=a150dff4#[🇺🇸]t.me/ConfigsHub
