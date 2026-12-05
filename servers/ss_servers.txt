@@ -8,7 +8,6 @@ ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206cVcrRzR3a2EwWnhPaGRzK3VkT1ZqTHMyWUJPanBOWWJ
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206cVcrRzR3a2EwWnhPaGRzK3VkT1ZqTHMyWUJPanBOWWJFWkY4NmRuc0ZmYz06VENHbVFHNFQzMEhoRHdwVGhGbFpSWnArWmdpRWVVa1VlNVJWU29iMWh6Zz0@46.225.191.218:12882#[🇩🇪]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0amdsdkpCY3pGdTJYOFl2RmJScXJ3aVdoUkVRcUZZcg==@ir1.daropanjareh1986.ir:2102#[🇮🇷]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3Wk1yUDlOQUFZcDdSVkRtcVVqbkVn@167.17.179.141:443#[🇯🇵]t.me/ConfigsHub
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpIMHA1dmgzWmZrSHZiNW9rUmtGdnVZNVl1QzREMkZHQw@get.farabot.lol:28070#[🇮🇷]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMSXo0cUlVdm5kMDFmVmlmYU14TnlhX2o%3D@get.farabot.lol:28057#[🇮🇷]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMSXo0cUlVdm5kMDFmVmlmYU14TnlhX2o%3D@get.farabot.lol:28060#[🇮🇷]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMSXo0cUlVdm5kMDFmVmlmYU14TnlhX2o%3D@get.farabot.lol:28069#[🇮🇷]t.me/ConfigsHub
@@ -28,4 +27,3 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443?#[🇬🇧]t.me/ConfigsH
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#[🇸🇬]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#[🇮🇹]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.201.129:19999#[🇬🇧]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#[🇨🇭]t.me/ConfigsHub
