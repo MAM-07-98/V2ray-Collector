@@ -1,4 +1,5 @@
 hysteria2://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@138.124.241.81:443/?sni=media.embrofree.org#%F0%9F%87%AB%F0%9F%87%AE238128%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://ai8f50xzr51p6qwn@itxa1poj.zibayeman.com:31229?security=tls&obfs=salamander&alpn=h2%2Chttp%2F1.1%2Ch3&obfs-password=3o2w8n0teyh0syjs&insecure=0&sni=itxa1poj.zibayeman.com#@MigMigVPNSHOP
 hysteria2://b8e72dea-29f0-41a5-94b0-b2be79085a67@135.126.21.63:443/?sni=berlin.stopurban.ru#%F0%9F%87%A9%F0%9F%87%AA238125%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://dongtaiwang.com@#%F0%9F%8C%8D238122%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160/?insecure=1&sni=www.bing.com#%F0%9F%87%AE%F0%9F%87%B1238133%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
