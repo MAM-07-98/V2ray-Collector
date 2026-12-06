@@ -2,4 +2,3 @@ hysteria2://41edb44c8e@103.88.243.142:11592/?insecure=1&sni=srv-17e124.21freedom
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@201.58.182.202:443/?sni=nl.alderfield.apruxdomain.xyz#%F0%9F%87%B3%F0%9F%87%B1238375%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-fr-001.fastervpn.world:443/?insecure=1&sni=vpn-fr-001.fastervpn.world#%F0%9F%87%AB%F0%9F%87%B7238381%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443/?sni=dc1.evilnet.lat#%F0%9F%87%A9%F0%9F%87%AA238377%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?security=tls&obfs=salamander&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&insecure=0&sni=49.12.106.247#Channel%20%3A%20%40Daily_Configs%20
