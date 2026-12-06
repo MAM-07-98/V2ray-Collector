@@ -1,1 +1,0 @@
-hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.9.242:50000-53000/?insecure=1&pinSHA256=cf7790610abd92e3c38d6bcf932d34ace22b8edfa9260d6a1270722359595502&sni=iosapps.itunes.apple.com#%F0%9F%9A%B997@v2ray_configs_pools

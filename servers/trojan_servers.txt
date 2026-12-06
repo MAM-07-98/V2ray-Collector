@@ -1,5 +1,3 @@
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.59:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=api.nextjobopportunityandclaimyouridealrole.com#[🇺🇸]t.me/ConfigsHub
-trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&alpn=http%2F1.1&headerType=none&fp=firefox&type=tcp&sni=fr.pipewer.com#[🇫🇷]t.me/ConfigsHub
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@77.239.98.161:443?sni=0o3vr2n5k2.bpuk2026.top&type=ws&allowInsecure=1&path=/images&host=0o3vr2n5k2.bpuk2026.top#[🇩🇪]t.me/ConfigsHub
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756#[🇺🇸]t.me/ConfigsHub
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t06.emfast.top#[🇺🇸]t.me/ConfigsHub
