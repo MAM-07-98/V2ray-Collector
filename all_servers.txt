@@ -1,3 +1,5 @@
+vless://9f1d1576-30a9-4234-a268-0c9156abdb95@172.66.43.130:80?encryption=none&security=none&type=ws&host=fi.dokhtarekhob.my.id&path=%2Fws#[🇺🇸]t.me/ConfigsHub
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080#[🇳🇱]t.me/ConfigsHub
 vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.18.2.2:80?encryption=none&security=none&type=ws&host=fi.dokhtarekhob.my.id&path=%2Fws#[🇺🇸]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080?spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#[🇳🇱]t.me/ConfigsHub
 vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@138.124.37.18:443?security=reality&encryption=none&pbk=mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&sni=de-modx.nodexphere.net#[🇩🇪]t.me/ConfigsHub
@@ -116,5 +118,3 @@ vless://7cfeb97e-a1d7-4a28-9bce-47b15eb12e43@login.arakphone.ir:52990?security=r
 vless://6af58713-a88c-4cfc-83e3-dfc66849b6cf@rial-ge5.torshikhoone.ir:443?security=reality&encryption=none&pbk=eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=b1c9c3d3cc3b662b#[🇩🇪]t.me/ConfigsHub
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTELEGRAM---NPV_IR---NPV_IR---NPV_IR---NPV_IR&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#[🇫🇷]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.49:8080#[🇳🇱]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@178.162.254.38:8388#[🇩🇪]t.me/ConfigsHub
-vless://7cfeb97e-a1d7-4a28-9bce-47b15eb12e43@login.arakphone.ir:20877?security=reality&encryption=mlkem768x25519plus.native.0rtt.x8gG46sgnzlkmCcqMSiaHnmUTYNAdKxyB0M1gK3FwQY&pbk=EUruIOHZUUUM2JKaBvHa45-IgEL-gJ-IXfv9kof0Fj8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aparat.com&sid=acf5cad48d9735b1#[🇮🇷]t.me/ConfigsHub
