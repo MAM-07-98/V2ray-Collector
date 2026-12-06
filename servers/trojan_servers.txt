@@ -1,3 +1,4 @@
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=fr.pipewer.com#[🇫🇷]t.me/ConfigsHub
+trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&sni=159.194.246.98#[🇷🇺]t.me/ConfigsHub
 trojan://6706e59a-a61d-4a68-b35b-48dfa50c83ed@104.18.31.193:8443?path=%2Fstream%2FDEVCOP%2F48dfa50c83ed%2Fcf-direct%3Fed%3D2048&security=tls&fragment=10-30%2C1-3%2Ctlshello&insecure=0&host=mulaz-ahvn.fimaf-qzf4nv.workers.dev&fp=firefox&type=ws&allowInsecure=0&sni=mulaz-ahvn.fimaf-qzf4nv.workers.dev#[🇺🇸]t.me/ConfigsHub
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&sni=t07.emfast.top#[🇺🇸]t.me/ConfigsHub
