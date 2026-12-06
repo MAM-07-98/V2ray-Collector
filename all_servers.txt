@@ -1,3 +1,4 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#[🇳🇱]t.me/ConfigsHub
 vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@138.124.37.18:443?security=reality&encryption=none&pbk=mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&sni=de-modx.nodexphere.net#[🇩🇪]t.me/ConfigsHub
 vless://9f1d1576-30a9-4234-a268-0c9156abdb95@162.159.135.42:80?encryption=none&security=none&type=ws&host=fi.dokhtarekhob.my.id&path=%2Fws#[🇨🇦]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#[🇮🇹]t.me/ConfigsHub
@@ -117,4 +118,3 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vmess://eyJhZGQiOiAiMTcyLjY0LjE0NS45MyIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJndWFud2FuZy5hd3Nuby5jb20iLCAiaWQiOiAiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL2hscy9jY3R2NXBoZC5tM3U4IiwgInBjcyI6ICIiLCAicG9ydCI6ICI0NDMiLCAicHMiOiBb8J+PgV10Lm1lL0NvbmZpZ3NIdWIiLCAic2N5IjogImF1dG8iLCAic25pIjogImd1YW53YW5nLmF3c25vLmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiLS0tIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0=
 vless://659f36a2-101f-0001-a191-22e908f55199@65.109.247.251:2087?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=713d146742e7011b.fekr-nakonam.ir#[🇫🇮]t.me/ConfigsHub
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.181:443#[🇬🇧]t.me/ConfigsHub
-vless://6ff8a124-831e-457f-b63b-1a87f82fe2cf@45.145.56.87:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=de.omgcloud.ru#[🇩🇪]t.me/ConfigsHub
