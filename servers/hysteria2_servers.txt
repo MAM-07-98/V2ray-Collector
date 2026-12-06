@@ -1,2 +1,2 @@
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?security=tls&insecure=0&sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA238436%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-fr-001.fastervpn.world:443/?insecure=1&sni=vpn-fr-001.fastervpn.world#%F0%9F%87%AB%F0%9F%87%B7238381%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:443?sni=fi.alderfield.apruxdomain.xyz&insecure=1#%F0%9F%87%AB%F0%9F%87%AE238464%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
