@@ -1,1 +1,2 @@
 hysteria2://aeMYG6D9j9a9WwKELztMbmoo@107.174.40.74:443?auth=aeMYG6D9j9a9WwKELztMbmoo&insecure=1&sni=www.microsoft.com#[🇺🇸]t.me/ConfigsHub
+hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444/?insecure=1&sni=www.lovelive-anime.jp#%F0%9F%87%BA%F0%9F%87%B8238804%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
