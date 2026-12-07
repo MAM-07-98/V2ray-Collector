@@ -1,3 +1,2 @@
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=fr.pipewer.com#[🇫🇷]t.me/ConfigsHub
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&sni=fr.pipewer.com&fp=firefox&alpn=http%2F1.1&type=tcp&headerType=none#[🇫🇷]t.me/ConfigsHub
-trojan://XG59623478@stirring-dane.rooster465.autos:443?security=tls&sni=stirring-dane.rooster465.autos#[🇦🇺]t.me/ConfigsHub
