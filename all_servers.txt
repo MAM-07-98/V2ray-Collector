@@ -1,3 +1,5 @@
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.72:19999#[🇺🇸]t.me/ConfigsHub
+vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.26.10.228:80?encryption=none&security=none&type=ws&host=fi.dokhtarekhob.my.id&path=%2Fws#[🇺🇸]t.me/ConfigsHub
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de28.hopnode.icu:443?security=reality&encryption=none&sni=a8083et.de28.hopnode.icu&fp=firefox&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&spx=%2F#[🇹🇷]t.me/ConfigsHub
 vless://918107a6-0f85-4081-b059-9a6cf87fae41@109.176.202.177:443?security=reality&encryption=none&pbk=4YuPm6_B_Aa9Um70LtKFnVfA_F8uiwwmXChE_pyXjX8&headerType=none&fp=chrome&type=tcp&sni=delivery.mp.microsoft.com&sid=ec77cd113fc57140#[🇩🇪]t.me/ConfigsHub
 vmess://eyJ2IjogIjIiLCAicHMiOiBb8J+HqfCfh6pddC5tZS9Db25maWdzSHViIiwgImFkZCI6ICJVUzAzMjAxNC5zc2dyZWVuLm9yZyIsICJwb3J0IjogIjQ0MyIsICJ0eXBlIjogIm5vbmUiLCAiaWQiOiAiODgxODFhODYtMWU3ZC00MTAzLTkyZjEtN2NmNDU5MjI3NzEyIiwgImFpZCI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi93ZXMiLCAiaG9zdCI6ICJVUzAzMjAxNC5zc2dyZWVuLm9yZyIsICJ0bHMiOiAidGxzIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlfQ==
@@ -116,5 +118,3 @@ vless://55b3fd10-3658-40a2-8951-ec90932d1d30@172.64.155.209:8443?mode=auto&secur
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.57.86:443?#[🇩🇪]t.me/ConfigsHub
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.245.170.82:443?#[🇩🇪]t.me/ConfigsHub
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.174.203:443?#[🇩🇪]t.me/ConfigsHub
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.183.65:443?#[🇩🇪]t.me/ConfigsHub
-vless://4e03b02b-799e-49b8-986f-293e1dff029b@p1real5.greewebservices.ir:1270?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#[🇧🇬]t.me/ConfigsHub
