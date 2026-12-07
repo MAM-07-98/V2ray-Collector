@@ -1,1 +1,2 @@
+trojan://XG59623478@stirring-dane.rooster465.autos:443?security=tls&sni=stirring-dane.rooster465.autos#[🇦🇺]t.me/ConfigsHub
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&sni=t06.emfast.top#[🇺🇸]t.me/ConfigsHub
