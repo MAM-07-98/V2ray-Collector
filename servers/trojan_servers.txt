@@ -1,1 +1,2 @@
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&sni=fr.pipewer.com&fp=firefox&alpn=http%2F1.1&type=tcp&headerType=none#[🇫🇷]t.me/ConfigsHub
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@5.223.51.84:443?security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&fp=firefox&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=%2Fimages#[🇸🇬]t.me/ConfigsHub
