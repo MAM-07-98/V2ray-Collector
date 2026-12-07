@@ -1,0 +1,2 @@
+hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@89.40.70.197:443/?sni=big2.cf-data-sync.ru#%F0%9F%87%B3%F0%9F%87%B1239528%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@big2.cf-data-sync.ru:443/?sni=big2.cf-data-sync.ru#%F0%9F%87%B3%F0%9F%87%B1239520%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
