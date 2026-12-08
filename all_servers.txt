@@ -1,3 +1,6 @@
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#[🇰🇿]t.me/ConfigsHub
+vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?path=%2Fxh&security=tls&alpn=h2&encryption=none&host=fi1.detectivegame.world&fp=chrome&type=xhttp&sni=fi1.detectivegame.world#[🇫🇮]t.me/ConfigsHub
+vless://e75ad2eb-6c1f-45ce-8023-f5f10875df66@103.244.145.138:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=zsde.eu-cdn294.com&fp=chrome&pbk=f4EJP55daJRlJkcZbbGsY-gFGGFGiXPPdfVxtNWQPCE&sid=c8621ebb1e56abb3&type=tcp&headerType=none#[🇩🇪]t.me/ConfigsHub
 vless://5363e829-4be4-4df3-8648-9ed3ae5e235c@185.199.158.195:2083?encryption=none&security=none&type=ws&host=185.199.158.195&path=%2F#[🇳🇱]t.me/ConfigsHub
 vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?mode=auto&path=/&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=0a6d793d.ferrin.uk#[🇷🇺]t.me/ConfigsHub
 vless://f87fe217-b5e1-4e50-80f0-2f4a08149e05@esq.sublinkplas.ir:12190?security=reality&encryption=none&pbk=33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM&headerType=none&fp=firefox&type=tcp&sni=delivery.mp.microsoft.com&sid=8101b9ba16eb77c7#[🇪🇸]t.me/ConfigsHub
@@ -115,6 +118,3 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJVTlieHF1SzFxMXAzRmM1VkVVeU02YzFUZFl4VjFRNA=
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJVTlieHF1SzFxMXAzRmM1VkVVeU02YzFUZFl4VjFRNA==@iran.masterteam.ir:1400#[🇮🇷]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJVTlieHF1SzFxMXAzRmM1VkVVeU02YzFUZFl4VjFRNA==@iran.masterteam.ir:1404#[🇮🇷]t.me/ConfigsHub
 vless://69c3a4db-4581-4d4a-a747-a0d4a143b98e@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws#[🇹🇷]t.me/ConfigsHub
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJVTlieHF1SzFxMXAzRmM1VkVVeU02YzFUZFl4VjFRNA==@iran.masterteam.ir:1402#[🇮🇷]t.me/ConfigsHub
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJVTlieHF1SzFxMXAzRmM1VkVVeU02YzFUZFl4VjFRNA==@iran.masterteam.ir:1401#[🇮🇷]t.me/ConfigsHub
-trojan://ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs@5.222.50.86:443?path=%2Fconnect%2Fc793b4d749868ce5ebc23da06570f20e%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&insecure=0&host=5.222.50.86&fp=chrome&type=ws&allowInsecure=0&sni=5.222.50.86#[🇫🇮]t.me/ConfigsHub
