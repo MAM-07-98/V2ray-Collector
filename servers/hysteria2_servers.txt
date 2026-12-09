@@ -1,4 +1,2 @@
-hysteria2://%2FePbb0p3SYbaNNNHIaV+f9jineCeAv0h@151.244.72.56:8444/?obfs=salamander&obfs-password=sKt8jyHeuoAfPlYZqNqULtZAknPZatHF&sni=n-eu-kdcs.cedarloopsync.com#%F0%9F%87%A9%F0%9F%87%AA240498%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://PxIE6CPCwqanLO9RUSz88f9jELFR1H5B@82.27.2.201:8444/?obfs=salamander&obfs-password=s5QzprxeXIlUCLrTILWcY%2Fn7XwLUTzYv&sni=n-eu-oidh.amberfieldtech.com#%F0%9F%87%A9%F0%9F%87%AA240497%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://PxIE6CPCwqanLO9RUSz88f9jELFR1H5B@82.27.2.201:8444?sni=n-eu-oidh.amberfieldtech.com&obfs-password=s5QzprxeXIlUCLrTILWcY%2Fn7XwLUTzYv&insecure=0&obfs=salamander&security=tls#Channel%20%3A%20%40hajika_v2
 hysteria2://PxIE6CPCwqanLO9RUSz88f9jELFR1H5B@82.27.2.201:8444?sni=n-eu-oidh.amberfieldtech.com&obfs=salamander&obfs-password=s5QzprxeXIlUCLrTILWcY%2Fn7XwLUTzYv#Channel%20%3A%20%40Daily_Configs
