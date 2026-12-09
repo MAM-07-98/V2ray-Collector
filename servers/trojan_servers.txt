@@ -1,0 +1,1 @@
+trojan://Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v@151.115.101.137:443?type=tcp&security=tls&allowInsecure=1#[🇵🇱]t.me/ConfigsHub
