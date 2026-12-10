@@ -1,3 +1,5 @@
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#[🇳🇱]t.me/ConfigsHub
+vless://d6e9109b-582b-49f4-8e58-535520698b27@177.202.66.231:443?encryption=none&extra={#[🇩🇪]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.132:8080#[🇳🇱]t.me/ConfigsHub
 vmess://eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjY3LjIyMC44NS40NiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiW/Cfh7rwn4e4XXQubWUvQ29uZmlnc0h1YiIsInNjeSI6ImF1dG8iLCJzbmkiOiI2Ny4yMjAuODUuNDYiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
 vless://5d6d00c7-04b0-44f4-9393-15ccf1b1eb21@5.182.4.113:2117?security=reality&encryption=none&pbk=_LgAz-bBWD_29-D-EUSTAoVT9nQaS0VPLMHScBJrnlo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=s3-msk.storage.bymsystems.uk&sid=9141cf074f5a8f54#[🇷🇺]t.me/ConfigsHub
@@ -116,5 +118,3 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#[🇬🇧]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#[🇮🇹]t.me/ConfigsHub
 vless://13982bad-0fae-4878-aafc-b185c8422abc@196.240.6.121:443?mode=auto&path=%2F&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=13982bad.ferrin.uk#[🇷🇺]t.me/ConfigsHub
-vmess://eyJhZGQiOiAiODQuMTcuNDEuMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiMTgwMDAiLCAicHMiOiBb8J+PgV10Lm1lL0NvbmZpZ3NIdWIiLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAibm9uZSIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ==
-vless://bf4a73fb-a07f-4e76-9d60-254347aebea1@fi-reserv.alderfield.apruxdomain.xyz:8443?mode=gun&security=reality&encryption=none&pbk=curfgvydJgmpmijm6QcMRHKk_BB1UADfhexLuh0pYAI&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#[🇩🇪]t.me/ConfigsHub
