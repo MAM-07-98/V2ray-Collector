@@ -1,0 +1,1 @@
+trojan://N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K@31.77.138.59:443?sni=fl.global-cdn.org&type=grpc&fp=firefox&alpn=h2&serviceName=ajv#[🇫🇮]t.me/ConfigsHub
