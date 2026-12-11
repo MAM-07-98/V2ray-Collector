@@ -1,3 +1,5 @@
+vless://674a9b19-5c04-4041-a453-135d41eb8aae@Support.zoom.us:80?path=/@canfingV2rayNG&security=none&encryption=none&host=LK-FREE.crazyhearthacker.store&type=ws#[🇦🇺]t.me/ConfigsHub
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#[🇨🇭]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#[🇺🇸]t.me/ConfigsHub
 vless://c46844ba-1ee9-4592-8a40-dd220390f597@187.54.13.90:443?flow=xtls-rprx-vision&security=reality&sni=se01.static-s3.org&fp=firefox&pbk=Ah92GPz7DePQhzVy1wMpB2i7I-ONOHmFI8tmgs9Bvzw&sid=4ed692757445e6ab&encryption=none&type=tcp#[🇸🇪]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@leviko-gb1979.shopingggg.ir:8080#[🇬🇧]t.me/ConfigsHub
@@ -116,5 +118,3 @@ vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx
 vless://e91a08fa-f796-45e9-a55d-a9c814ccb556@185.231.204.17:443?security=reality&flow=xtls-rprx-vision&fp=randomized&pbk=RhT89A03PdRQI1KKYAOjJXB5MCELz4EK7RoSEmzTNXY&sid=9a43d4d2b2c7a253&sni=luka.roytg.com#[🇳🇱]t.me/ConfigsHub
 vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?flow=xtls-rprx-vision&security=reality&sni=fi.nepulsed.org&fp=firefox&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&sid=2d68a3ea032368b8#[🇫🇮]t.me/ConfigsHub
 vless://ca416814-a49f-4994-8558-b0475df6b217@95.215.108.39:443?mode=gun&security=reality&encryption=none&pbk=IUDi85KWhVw-DF1KPwp__n3tpCSaGdE2qMbN-5NqyV0&fp=chrome&type=grpc&serviceName=grpc&sni=www.redhat.com&sid=aff2c9d6#[🇷🇺]t.me/ConfigsHub
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#[🇮🇹]t.me/ConfigsHub
-vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:32812?type=grpc&security=reality&fp=firefox&pbk=rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E&sid=d43a51d6b0196f97&sni=pl2.jetstoreapp.ru&mode=gun&serviceName=9d0812dacc59#[🇳🇱]t.me/ConfigsHub
