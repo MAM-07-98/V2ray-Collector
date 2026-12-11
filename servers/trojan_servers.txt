@@ -1,1 +1,1 @@
-trojan://N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K@31.77.138.59:443?sni=fl.global-cdn.org&type=grpc&fp=firefox&alpn=h2&serviceName=ajv#[🇫🇮]t.me/ConfigsHub
+trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?type=xhttp&security=tls&path=%2F&host=i4jrcuk8lvn2.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#[🇺🇸]t.me/ConfigsHub
