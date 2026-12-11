@@ -1,1 +1,3 @@
+trojan://UX82473651@keen-mammal.otter826.click:443?mux=1&allowInsecure=1&sni=keen-mammal.otter826.click#[🇸🇬]t.me/ConfigsHub
+trojan://UX82473651@precise-bream.otter826.click:443?mux=1&allowInsecure=1&sni=precise-bream.otter826.click#[🇸🇬]t.me/ConfigsHub
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&sni=t06.emfast.top#[🇺🇸]t.me/ConfigsHub
