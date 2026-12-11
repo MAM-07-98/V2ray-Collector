@@ -3,5 +3,4 @@ trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?sn
 trojan://9ec9f3de-cb43-418e-9377-22e5e404c784@hkff.fzvip1.com:27110?sni=www.biliimg.com&allowInsecure=1#[🇸🇬]t.me/ConfigsHub
 trojan://A4sQa31D5CAaCPUwgRl81w@iippp.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&insecure=0&host=109hzdgypyx2.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[🇺🇸]t.me/ConfigsHub
 trojan://A4sQa31D5CAaCPUwgRl81w@mvn.kakeroo.ir:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=109hzdgypyx2.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[🇺🇸]t.me/ConfigsHub
-trojan://N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K@31.77.138.59:443?sni=fl.global-cdn.org&type=grpc&fp=firefox&alpn=h2&serviceName=ajv#[🇫🇮]t.me/ConfigsHub
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#[🇩🇪]t.me/ConfigsHub
