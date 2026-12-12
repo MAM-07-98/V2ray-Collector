@@ -1,3 +1,5 @@
+vless://5d5b329e-857c-4403-85ab-ef32e3251496@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#[🇹🇷]t.me/ConfigsHub
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@185.147.26.19:18581?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&sni=at.chick-chirik.com#[🇷🇺]t.me/ConfigsHub
 vless://b4593c79-df0e-4a00-b270-1651f3e854ed@xf54379c8cff.didpadaz.ir:28443?encryption=none&security=reality&type=tcp&headerType=none&sni=www.apple.com&fp=chrome&pbk=A-WcezAbYc6GrL7gqM9Kg89OAgLBp2nxC_wrpenGlDg&sid=b7e45d3a65bfc319#[🇮🇷]t.me/ConfigsHub
 vless://e82fb509-5254-438d-a724-cbc2c8e79adc@dankje-up.mycarservhpdd10.ir:49449?mode=auto&path=%2F&security=reality&encryption=mlkem768x25519plus.native.0rtt.O-TIwxkPQkMV1zt2_Hz9ilAvacsVWb_-p2rjU403YUg&pbk=kLg4V-IvFJp4XgUXhRPhivNLEmcluGLvO4qjWoGkvAs&host=firefox.com&fp=chrome&type=xhttp&sni=firefox.com&sid=72e9a40fc021f365#[🇳🇱]t.me/ConfigsHub
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#[🇰🇿]t.me/ConfigsHub
@@ -116,5 +118,3 @@ vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&
 vless://920c9ab5-25ea-00ff-8c18-00f307180ef4@dev.rivenbrook.com:22?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com%2F%2F&headerType=http&type=tcp#[🇺🇸]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.89:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.158:5555#[🇯🇵]t.me/ConfigsHub
-vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?path=%2Fvless%2F%23Farah_VPN-65&security=none&encryption=none&type=ws#[🇳🇱]t.me/ConfigsHub
-vless://0e5cff83-4bda-4167-a6a0-d825f8c1a6c0@api.ashfieldatlas.top:443?type=tcp&security=reality&sni=api.ashfieldatlas.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox&flow=xtls-rprx-vision#[🇷🇺]t.me/ConfigsHub
