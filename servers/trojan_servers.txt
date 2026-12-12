@@ -1,10 +1,8 @@
-trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27100?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27110?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27150?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
-trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27160?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27190?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27240?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27300?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27305?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27312?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
-trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27315?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
+trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?security=tls&sni=space.byu.id.yxls.eu.cc&insecure=0&allowInsecure=0&type=ws&host=space.byu.id.yxls.eu.cc&path=%2Fus-gllc@ThePackageCom#[🇺🇸]t.me/ConfigsHub
