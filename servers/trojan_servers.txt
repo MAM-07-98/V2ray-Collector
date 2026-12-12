@@ -9,4 +9,3 @@ trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27305?allowInsecure
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27312?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27315?allowInsecure=1&sni=www.biliimg.com#[🇸🇬]t.me/ConfigsHub
 trojan://AE62539071@wanted-marmoset.rooster465.autos:443?security=tls&sni=wanted-marmoset.rooster465.autos&path=%2f#[🇦🇺]t.me/ConfigsHub
-trojan://a2326eef-a9b9-4d05-a890-8631ffa19f07@v1us9.stablenode.cloud:24421?allowInsecure=0&fp=safari#[🇺🇸]t.me/ConfigsHub
