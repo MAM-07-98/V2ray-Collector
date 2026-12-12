@@ -1,1 +1,2 @@
 trojan://ce1b698f-7dfb-4bb0-9605-987576a72bfd@us02.node.qixi.best:443?sni=us02.node.qixi.best&type=ws&path=/download&host=us02.node.qixi.best#[🇺🇸]t.me/ConfigsHub
+trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#[🇵🇱]t.me/ConfigsHub
