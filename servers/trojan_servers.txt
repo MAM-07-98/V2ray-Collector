@@ -1,3 +1,2 @@
 trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#[🇭🇰]t.me/ConfigsHub
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#[🇩🇪]t.me/ConfigsHub
 trojan://og7z59up8iv4afom@nexia.totallynotx.com:8585?fp=chrome&pbk=pg4HzlPIweyrvg_oK_B1tBrRogw5NcxStGKu1S9sfBk&security=reality&sid=40175c1b&sni=ai.android&spx=%2Fdfcc8b9bab58fe1&type=tcp#[🇳🇱]t.me/ConfigsHub
