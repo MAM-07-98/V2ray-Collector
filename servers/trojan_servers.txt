@@ -1,1 +1,2 @@
+trojan://05bf7037-a3d0-3d4a-96ea-fc4787f798e0@scloud50.jafiyun.ltd:22050?security=tls&sni=scloud50.jafiyun.ltd#[🏁]t.me/ConfigsHub
 trojan://6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8%3D@31.77.75.78.sslip.io:2087?fp=firefox&pbk=6hEIK6cajbg29_z59ZB6lSm5x_QEtptasuGliBqqHFM&security=reality&sid=01286c23cae74d&sni=31.77.75.78.sslip.io&spx=%2F98ed9109f3076c5&type=tcp#[🇵🇱]t.me/ConfigsHub
