@@ -1,3 +1,5 @@
+vless://8238d8c0-d56b-493e-8a5a-85586dd129b3@185.114.157.11:443?encryption=none&type=xhttp&security=tls&sni=nl.vitalbest.site&fp=firefox&alpn=h2,http/1.1&path=/assets/3d64dd50b306&host=nl.vitalbest.site&mode=auto#[🇳🇱]t.me/ConfigsHub
+vless://7f595d0e-3400-40f3-b375-75dc9bc23f73@91.196.161.76:443?flow=xtls-rprx-vision&fp=edge&pbk=PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM&security=reality&sni=pl3.omgcloud.ru&type=tcp#[🇵🇱]t.me/ConfigsHub
 vless://aa8d7bf2-26e2-46bb-ac3b-33a932d26cb3@179.253.95.75:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=179-253-95-75.nip.io&fp=firefox&security=reality&pbk=CaiFtjewWx5iv7SQiOx9bayaWuMDet4P2zsc6EecIhQ&sid=ecadb24f270b5e29#[🇵🇱]t.me/ConfigsHub
 vless://c265c336-cd1a-4a1b-8ad4-861e1416e618@185.156.110.20:880?security=&encryption=mlkem768x25519plus.native.0rtt.Jj83QW2a3F-Qxy1YVVjm63_xqdMtM1eeCBGwzSGVZVw&headerType=none&type=tcp#[🇳🇱]t.me/ConfigsHub
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@194.87.227.156:2053?flow=xtls-rprx-vision&security=tls&sni=194.87.227.156&fp=chrome#[🇩🇪]t.me/ConfigsHub
@@ -116,5 +118,3 @@ vless://64f59576-d568-4ef5-a041-83aad7f48f99@31.76.19.245:24445?encryption=none&
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@104.16.254.199:443?path=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=senflarelink-node-08gxpi.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=senflarelink-node-08gxpi.pages.dev#[🇺🇸]t.me/ConfigsHub
 vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&headerType=http&host=play.googleapis.com&path=%2F&security=none&type=tcp#[🇹🇷]t.me/ConfigsHub
 vless://18535741-e8b3-4b43-9348-785b55936751@ov-germany1.09vpn.com:80?encryption=none&host=ov-germany1.09vpn.com&path=%2Fvless%2F&security=none&type=ws#[🇩🇪]t.me/ConfigsHub
-vless://d49d7020-7adb-4c66-920b-8f852d5249de@v2new.nimbaha9.ir:8080?path=/XDS45&security=none&encryption=none&host=v2new.nimbaha9.ir&type=ws#[🇹🇷]t.me/ConfigsHub
-vless://c57dfe75-f85d-45db-a59a-56ec1563ea84@65.109.182.74:8585?spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=&encryption=none&headerType=none&type=tcp#[🇫🇮]t.me/ConfigsHub
