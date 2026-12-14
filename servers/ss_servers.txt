@@ -6,6 +6,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2eXpjR3hMYWx4MFQ@108.181.88.2:443#[🇺🇸]
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp%2BNEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#[🇬🇧]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY%3D@23.162.152.245:443#[🇫🇷]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ@130.49.189.158:43558#[🇦🇱]t.me/ConfigsHub
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQbUNxSzk4V3FoU0M=@134.195.198.163:443#[🇨🇦]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmdWNrZnVja3hqcGdmdw@54.64.16.147:8087#[🇯🇵]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmdWNrZnVja3hqcGdmdw@ipv4.ap-northeast-1.aws.proxy.moslb.com:8087#[🇯🇵]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#[🇳🇱]t.me/ConfigsHub
@@ -24,6 +25,7 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.29.60:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.31.150:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.199.75:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.183:5555#[🇯🇵]t.me/ConfigsHub
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.164:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#[🇯🇵]t.me/ConfigsHub
@@ -31,7 +33,6 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.129.80:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.132.94:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.154.126:5555#[🇯🇵]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.191:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.1.127:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.10.204:5555#[🇯🇵]t.me/ConfigsHub
@@ -52,10 +53,12 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.248:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.48:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.135:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#[🇯🇵]t.me/ConfigsHub
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.151:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206TmVrb0NsYXVkZUtvcmVhbjIwMjYh@203.236.144.48:8388#[🇰🇷]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.135:19999#[🇺🇸]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.47:19999#[🇸🇬]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003#[🇨🇦]t.me/ConfigsHub
+ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@198.244.202.215:19999#[🇬🇧]t.me/ConfigsHub
 ss://chacha20-ietf-poly1305:QCXDxuDlTTMD7jtgHUjIoj@193.29.139.212:8080#[🇳🇱]t.me/ConfigsHub
