@@ -1,3 +1,9 @@
+vless://753c69a3-c2c5-42fc-b212-d65be44eff11@clash.zehh.de5.net:443?security=reality&encryption=none&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=c5265be9bcd5c30c#[🇺🇸]t.me/ConfigsHub
+vless://93e81c90-4691-47b0-85d1-1f04706f0da3@r52eed005a3085a38.valzema.ir:2086?security=none&encryption=mlkem768x25519plus.native.0rtt.uP-6FIkE_DZM-cVlEinTAx0VTX2rRZYCrXDEwuhETGg&host=support-shield.nvidia.it&headerType=http&type=tcp&flow=xtls-rprx-vision#[🇵🇱]t.me/ConfigsHub
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.102:5555#[🇯🇵]t.me/ConfigsHub
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@198.244.202.215:19999#[🇬🇧]t.me/ConfigsHub
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#[🇨🇭]t.me/ConfigsHub
+ss://M2QzYjE1OWQtZTMxMy00YjRmLWIyNDgtOTliZjEwNjQxNzVhOg==@zula.ir:80#[🇮🇷]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.202.215:19999#[🇬🇧]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@79.127.184.104:19999#[🇨🇭]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#[🇸🇬]t.me/ConfigsHub
@@ -112,9 +118,3 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#[🇯🇵]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmdWNrZnVja3hqcGdmdw@54.64.16.147:8087#[🇯🇵]t.me/ConfigsHub
 vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?security=reality&encryption=none&pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a63367d06006b716#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.173:5555#[🇯🇵]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.129.80:5555#[🇯🇵]t.me/ConfigsHub
-vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443?security=reality&encryption=none&pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&host=www.apple.com&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=f85930b7b7fd1b57#[🇸🇬]t.me/ConfigsHub
-vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?security=reality&encryption=none&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuji.etherhub.cc&sid=bd6f67b6b2152b45#[🇯🇵]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.15.175:5555#[🇯🇵]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.1.127:5555#[🇯🇵]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.183:5555#[🇯🇵]t.me/ConfigsHub
