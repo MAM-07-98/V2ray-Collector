@@ -1,3 +1,5 @@
+trojan://2L4oa_o-j21N7m_-5Pvf7nyBXFb9ilYM@46.203.233.127:8447?security=tls&insecure=0&fp=firefox&type=grpc&serviceName=grpc&allowInsecure=0&sni=assets0174.static.tv-av.fun#[🇩🇪]t.me/ConfigsHub
 trojan://38208e6f-9957-403d-a363-ab64e9664262@op.bcv1.com:11000?allowInsecure=1&sni=www.biliimg.com#[🇺🇸]t.me/ConfigsHub
 trojan://W-K0xvBhM6y3S2M-T7nP8ZoJE-DJjTf2@48.102.167.137:9443?security=tls&sni=patch.8ipgames.net&alpn=h2%2Chttp%2F1.1&fp=safari#[🇳🇱]t.me/ConfigsHub
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#[🇩🇪]t.me/ConfigsHub
 trojan://da2ba9e8-dccd-44a5-ac80-dacbe128609c@op.bcv1.com:11000?allowInsecure=1&sni=www.biliimg.com#[🇺🇸]t.me/ConfigsHub
