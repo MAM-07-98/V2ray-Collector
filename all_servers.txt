@@ -1,3 +1,5 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpSTGl3WHN0d2p3Y1RTTmQwNDQxOHpUOUNNbG5MMVV5cFQ3L05Ha2F3M1JrPQ==@[2a01:7e01::2000:f5ff:fe16:4a57]:443#[🏁]t.me/ConfigsHub
+vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?encryption=none&fp=&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&security=reality&serviceName=sync.v1.RelayService&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&type=grpc#[🇸🇪]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#[🇨🇭]t.me/ConfigsHub
 vless://c6156d91-378b-4408-b5b3-2dae7befd6bd@185.252.148.172.nip.io:2053?encryption=none&security=reality&sni=www.microsoft.com&fp=chrome&pbk=M-b_Ogn4yYu72L-pyHTG6FsPECzUfpBhIsSUYcLU8A4&sid=8c269e00&spx=%2F74d742e1e8f02fc&type=tcp&headerType=none#[🇩🇪]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#[🇨🇭]t.me/ConfigsHub
@@ -116,5 +118,3 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.183:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.15.111:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.1.127:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#[🇯🇵]t.me/ConfigsHub
-vmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJiYTExMTZlMi04YzJmLTRlM2QtOGU1MC1jOTU0MzYwY2Y5NzAiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwb3J0IjoiNDQzIiwicHMiOiJb8J+HqPCfh6ZddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6Ind3dy53aW5kb3dzc2VhcmNodG9vbHMuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0=
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.146:5555#[🇯🇵]t.me/ConfigsHub
