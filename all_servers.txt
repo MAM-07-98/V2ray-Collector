@@ -1,3 +1,5 @@
+vmess://eyJhZGQiOiIxMDQuMjEuMy45OSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJb8J+HuvCfh7hddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.74:443?security=reality&encryption=none&pbk=kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI&headerType=none&type=tcp&sni=f0d7aft.nl13.h1clayd.click&sid=8956c57cb4c4f8d2#[🇳🇱]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpSTGl3WHN0d2p3Y1RTTmQwNDQxOHpUOUNNbG5MMVV5cFQ3L05Ha2F3M1JrPQ==@[2a01:7e01::2000:f5ff:fe16:4a57]:443#[🏁]t.me/ConfigsHub
 vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?encryption=none&fp=&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&security=reality&serviceName=sync.v1.RelayService&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&type=grpc#[🇸🇪]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#[🇨🇭]t.me/ConfigsHub
@@ -116,5 +118,3 @@ vless://802dcc27-564f-427e-834c-991bbd160b0c@cdn.speedur.org:443?path=%2F%3Fed%3
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.41.139:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.183:5555#[🇯🇵]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.15.111:5555#[🇯🇵]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.1.127:5555#[🇯🇵]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#[🇯🇵]t.me/ConfigsHub
