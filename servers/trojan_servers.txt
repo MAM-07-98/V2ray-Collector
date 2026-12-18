@@ -1,1 +1,2 @@
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#[🇩🇪]t.me/ConfigsHub
 trojan://pUHqPqr3IHeGzI3DsjQxRYl7ifhnVJVA@bestv2f.bestvxau.ir:17490?security=reality&pbk=sEWwVD9Ni-UR306xngISNwK4ZetmJETDyfbQq3-2hVM&headerType=none&fp=chrome&type=tcp&sni=play-apps-features.googleusercontent.com&sid=662a866856e4f8d4#[🇮🇷]t.me/ConfigsHub
