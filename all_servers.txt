@@ -1,3 +1,6 @@
+vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80?path=%2Fvless%2F&security=none&encryption=none&host=sc-thenetherlands1.09vpn.com&type=ws#[🇳🇱]t.me/ConfigsHub
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3QXN0V1Z1R3FPb2VXVHhoRXk1YlBieS1sZ0JzYWpmcg==@octpus.qavmuk.ir:2095#[🇮🇷]t.me/ConfigsHub
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=firefox&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#[🇫🇮]t.me/ConfigsHub
 vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiW/Cfh7nwn4e3XXQubWUvQ29uZmlnc0h1YiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 vmess://eyJhZGQiOiIxNDcuOTAuMzEuMjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJb8J+Hs/Cfh7FddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.84.188:22224?encryption=none&security=none&type=tcp#[🇫🇷]t.me/ConfigsHub
@@ -115,6 +118,3 @@ vless://89f730ef-fe84-40a1-ae8e-213e3264a677@ht7ttwj49g.denfumi.ir:6580?encrypti
 vless://89f730ef-fe84-40a1-ae8e-213e3264a677@det.asasin1.ir:22?encryption=mlkem768x25519plus.native.0rtt.OBkagr5D78PJJtd0h5mcnyazj4PU_cJUIpVqzkiRMiA&security=none&type=tcp&headerType=http&path=%2F&host=chatgpt.com#[🏁]t.me/ConfigsHub
 vless://89f730ef-fe84-40a1-ae8e-213e3264a677@wia1hxtfhw.clafixa.ir:220?encryption=none&security=tls&type=ws&headerType=none&path=%2F&host=Tunde.pasarguardspeed.ir&sni=Tunde.pasarguardspeed.ir&fp=chrome#[🇮🇷]t.me/ConfigsHub
 vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#[🇳🇱]t.me/ConfigsHub
-vless://89f730ef-fe84-40a1-ae8e-213e3264a677@e6r2tebrkb.shopspeedy.ir:4510?encryption=none&security=tls&type=ws&headerType=none&path=%2F&host=Tunde.pasarguardspeed.ir&sni=Tunde.pasarguardspeed.ir&fp=chrome#[🇮🇷]t.me/ConfigsHub
-vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?path=%2Fxh&security=tls&alpn=h2&encryption=none&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#[🇫🇮]t.me/ConfigsHub
-ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ%3D%3D@82.38.31.46:8080#[🇳🇱]t.me/ConfigsHub
