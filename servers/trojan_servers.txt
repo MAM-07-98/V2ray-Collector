@@ -1,6 +1,5 @@
 trojan://6edc9363c16bb2f7861bc1ab96edd69f@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
 trojan://81f683c3f594588c69c9494526a57f3d@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
-trojan://SvCfTrojanbcdd0a945ddc@#[🇩🇪]t.me/ConfigsHub
 trojan://b84de87320ca97b4ff862f916cc67eaa@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
 trojan://bdbc9026183061770d64c6db2eab4ac7@ja262.magiclampcloud.cn:59443?type=tcp#[🇨🇳]t.me/ConfigsHub
 trojan://humanity@172.67.180.92:443?security=tls&sni=www.multiplydose.com&type=ws&host=www.multiplydose.com&path=%2Fassignment#[🇺🇸]t.me/ConfigsHub
