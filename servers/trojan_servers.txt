@@ -2,10 +2,11 @@ trojan://002023c45d18bca3eba2757bb683309a@ja262.magiclampcloud.cn:59443?security
 trojan://002023c45d18bca3eba2757bb683309a@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
 trojan://0255972f1b5cc33c6f87fbc561085684@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com#[🇨🇳]t.me/ConfigsHub
 trojan://14bac0e43c849123ccb0fd0690f24316@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#[🇨🇳]t.me/ConfigsHub
+trojan://1a4dbf8b75346468b85c8d7f70c0cc75@ja304.magiclampcloud.cn:59443?type=tcp#[🇨🇳]t.me/ConfigsHub
 trojan://43deb843e3f5da502d0b394995fc42d2@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
-trojan://64ec9c307e484b45867d8678d4be2180@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
+trojan://SvCfTrojanbcdd0a945ddc@#[🇩🇪]t.me/ConfigsHub
+trojan://SvCfTrojanbcdd0a945ddc@[2a06:98c1:3120::7]:443?security=tls&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&sni=proxy.csctvawtfagent.com&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#[🏁]t.me/ConfigsHub
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t29.emnode.top#[🇩🇪]t.me/ConfigsHub
 trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#[🇫🇮]t.me/ConfigsHub
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=firefox&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#[🇫🇮]t.me/ConfigsHub
 trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=firefox&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#[🇫🇮]t.me/ConfigsHub
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=hk.catxstar.com#[🇩🇪]t.me/ConfigsHub
