@@ -1,3 +1,7 @@
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#[🇮🇹]t.me/ConfigsHub
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@wwww.fervian.ir:443?encryption=none&security=reality&sni=tgju.org&fp=chrome&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&sid=625ca087&type=tcp&headerType=none#[🇩🇪]t.me/ConfigsHub
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@68.67.199.160:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[🇺🇸]t.me/ConfigsHub
+vless://a49614e8-458f-4569-b78f-84b57b1ccfa1@130.78.25.122:443?mode=stream-one&path=%2Fapi%2Fv1%2F3cdf722c&security=reality&encryption=none&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%221-4%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%22600-1200%22%7D%7D&pbk=ZJYLjvTwmkcCN3Hof-lp9YwF-OieEXX7UQxZvcHn8jQ&host=oakvalley.frd21.ru&fp=firefox&spx=%2F&type=xhttp&sni=oakvalley.frd21.ru&sid=87ff95f248dee4a8#[🇩🇪]t.me/ConfigsHub
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.61.224.112:22223?encryption=none&security=none&type=tcp#[🇬🇧]t.me/ConfigsHub
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.61.224.112:22222?encryption=none&security=none&type=tcp#[🇬🇧]t.me/ConfigsHub
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.61.224.112:22224?encryption=none&security=none&type=tcp#[🇬🇧]t.me/ConfigsHub
@@ -114,7 +118,3 @@ vmess://eyJhZGQiOiIxNzMuMjMyLjE4Ni4yNCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJo
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.151.216:22222?encryption=none&security=none&type=tcp#[🇬🇧]t.me/ConfigsHub
 vless://47729307-45aa-44d8-bdca-5d5e061c54e8@usa2.vpndirect.net:443?security=tls&encryption=none&sni=20hnkjdt90.usa2.vpndirect.net&allowInsecure=0&type=grpc&fp=firefox&insecure=0&serviceName=v1.segment.Nr-Tn3ezckqTa8zH.ts#[🇷🇺]t.me/ConfigsHub
 ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ%3D%3D@82.38.31.189:8080#[🇳🇱]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@135.148.42.13:8388#[🇺🇸]t.me/ConfigsHub
-ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ%3D%3D@82.38.31.220:8080#[🇳🇱]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@40.160.86.43:8388#[🇺🇸]t.me/ConfigsHub
-vmess://eyJ2IjogIjIiLCAicHMiOiBb8J+HqfCfh6pddC5tZS9Db25maWdzSHViIiwgImFkZCI6ICIxNDkuODguMTA3LjM4IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20ifQ==
