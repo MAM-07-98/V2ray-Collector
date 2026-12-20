@@ -1,7 +1,2 @@
 trojan://367473e73056a0192925e43298b88201@tyy129.magiclampcloud.com:59443?type=tcp#[🇨🇳]t.me/ConfigsHub
-trojan://81f683c3f594588c69c9494526a57f3d@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
-trojan://828b96278358962c945c18913e3ce5b7@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
-trojan://DyxOlYWfEYVf@193.8.139.22:443?sni=sb24.ir&peer=sb24.ir&security=tls#[🇮🇷]t.me/ConfigsHub
-trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=reality&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#[🇩🇪]t.me/ConfigsHub
-trojan://SvCfTrojanbcdd0a945ddc@[2a06:98c1:3120::7]:443?security=tls&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&sni=proxy.csctvawtfagent.com&alpn=http%2F1.1&fp=hellochrome_120&dialMode=oob.0#[🏁]t.me/ConfigsHub
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#[🇺🇸]t.me/ConfigsHub
