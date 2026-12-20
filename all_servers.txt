@@ -1,3 +1,5 @@
+vmess://eyJhZGQiOiIxODguMTkxLjExMS41NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJb8J+HrPCfh6dddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vless://64f59576-d568-4ef5-a041-83aad7f48f99@31.76.19.245:24445?encryption=none&mode=auto&path=/20bc1d07aa38&pbk=RNizoSeyTZa_4I0s2AxO651rITsFVK9BoAA9fvOorXA&security=reality&sid=5643afdd2793a08c&sni=www.microsoft.com&type=xhttp#[🇫🇮]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.204:19999#[🇳🇱]t.me/ConfigsHub
 vless://8110f4c1-9f71-464c-bb3e-8f573fdd82f0@vi.amiranvip.sbs:8880?alpn=h2%2Chttp%2F1.1&encryption=none&fp=chrome&host=vi.amiranvip.sbs&path=%2Fapp%2Fv1%2Fconfiguration&security=tls&sni=vi.amiranvip.sbs&type=httpupgrade#[🇳🇱]t.me/ConfigsHub
 vless://8110f4c1-9f71-464c-bb3e-8f573fdd82f0@vi.amiranvip.sbs:8080?encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&host=vi.amiranvip.sbs&mode=auto&path=%2Fweb%2Fservice%2Fmanagement&pbk=W6xkObaAr9szgBJmlwu3X7nb_H26M6GYri3f7Td22E8&security=reality&sid=d2e5fa1f&sni=legal.samsungdm.com&spx=%2Fd3d9453a0dc3d13&support-x25519mlkem768=true&type=xhttp&x_padding_bytes=100-1000#[🇳🇱]t.me/ConfigsHub
@@ -116,5 +118,3 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@76.9.109.52:52014?security=reality&
 vmess://eyJhZGQiOiIyMTcuMjE3LjIxMi4xNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6Ilvwn4ez8J+HsV10Lm1lL0NvbmZpZ3NIdWIiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.146.124.9:19999#[🇨🇿]t.me/ConfigsHub
 vless://bfc05eb2-f936-40c7-b1a8-9747b5f8f27e@91.107.134.211:2094?encryption=none&security=none&type=tcp#[🇩🇪]t.me/ConfigsHub
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#[🇳🇱]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.18:19999#[🇳🇱]t.me/ConfigsHub
