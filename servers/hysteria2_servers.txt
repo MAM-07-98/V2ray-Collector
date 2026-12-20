@@ -1,2 +1,0 @@
-hysteria2://vpNJEY@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#@EstekhrajConfigbot-%20Code:9tqvzwd
-hysteria2://vpNJEY@[2a0f:5707:aaf1:11a6::1]:36264?security=tls&obfs=salamander&obfs-password=Telegram%40vpnjey&insecure=1&sni=de2.jey.cc.cd#@EstekhrajConfigbot-%20Code:inz00yo
