@@ -1,1 +1,2 @@
+trojan://90d4384d3893a8f46c45746e8abf889a@ja304.magiclampcloud.cn:59443?type=tcp#[🇨🇳]t.me/ConfigsHub
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#[🇯🇵]t.me/ConfigsHub
