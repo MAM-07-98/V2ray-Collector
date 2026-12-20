@@ -1,5 +1,4 @@
-trojan://6edc9363c16bb2f7861bc1ab96edd69f@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
-trojan://81f683c3f594588c69c9494526a57f3d@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
 trojan://b84de87320ca97b4ff862f916cc67eaa@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
-trojan://bdbc9026183061770d64c6db2eab4ac7@ja262.magiclampcloud.cn:59443?type=tcp#[🇨🇳]t.me/ConfigsHub
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20028?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#[🇩🇪]t.me/ConfigsHub
 trojan://humanity@172.67.180.92:443?security=tls&sni=www.multiplydose.com&type=ws&host=www.multiplydose.com&path=%2Fassignment#[🇺🇸]t.me/ConfigsHub
+trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast2.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=bcg6lo3o7fnb.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#[🇺🇸]t.me/ConfigsHub
