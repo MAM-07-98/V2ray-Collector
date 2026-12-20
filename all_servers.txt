@@ -1,3 +1,5 @@
+vless://7d4a8e01-a063-4745-a791-e24233a14a5d@sg.075661.xyz:47776?security=reality&encryption=none&pbk=-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=d819a4be9016#[🇸🇬]t.me/ConfigsHub
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[🇪🇸]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#[🇮🇹]t.me/ConfigsHub
 vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@wwww.fervian.ir:443?encryption=none&security=reality&sni=tgju.org&fp=chrome&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&sid=625ca087&type=tcp&headerType=none#[🇩🇪]t.me/ConfigsHub
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@68.67.199.160:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[🇺🇸]t.me/ConfigsHub
@@ -116,5 +118,3 @@ vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.122.94:19999#[🇺🇸]t.me/ConfigsHub
 vmess://eyJhZGQiOiIxNzMuMjMyLjE4Ni4yNCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJb8J+HuvCfh7hddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.151.216:22222?encryption=none&security=none&type=tcp#[🇬🇧]t.me/ConfigsHub
-vless://47729307-45aa-44d8-bdca-5d5e061c54e8@usa2.vpndirect.net:443?security=tls&encryption=none&sni=20hnkjdt90.usa2.vpndirect.net&allowInsecure=0&type=grpc&fp=firefox&insecure=0&serviceName=v1.segment.Nr-Tn3ezckqTa8zH.ts#[🇷🇺]t.me/ConfigsHub
-ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ%3D%3D@82.38.31.189:8080#[🇳🇱]t.me/ConfigsHub
