@@ -1,1 +1,0 @@
-trojan://bpb-trojan@104.26.5.57:443?sni=kargar001.pages.dev&alpn=h3&fp=chrome&type=ws&path=%2Ftr&ed=2560&eh=Sec-WebSocket-Protocol#[🇺🇸]t.me/ConfigsHub
