@@ -1,3 +1,4 @@
+vless://708b554d-f505-4925-82d7-0cb488e440b6@212.87.190.1:9443?encryption=none&security=reality&sni=s6xnqbaju7.mail.ru&pbk=yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc&sid=773766fc725cf7f2&type=xhttp&mode=auto&host=s6xnqbaju7.mail.ru&path=%2Fxhttp#[🇪🇪]t.me/ConfigsHub
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-it4516.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[🇮🇹]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.150.248.97:19999#[🇮🇱]t.me/ConfigsHub
 vless://93e81c90-4691-4020-85d1-1f04706f0da3@static.65.102.98.91.clients.your-server.de:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.214.145.90.157.clients.your-server.de#[🇩🇪]t.me/ConfigsHub
@@ -117,4 +118,3 @@ vmess://eyAidlvwn4ep8J+Hql10Lm1lL0NvbmZpZ3NIdWIiLCAiYWRkIiA6ICIxMzIuMTQ1LjgwLjIz
 vmess://eyAidlvwn4ep8J+Hql10Lm1lL0NvbmZpZ3NIdWIiLCAiYWRkIiA6ICIxNjkuMTk3LjE0Mi4yMiIsICJwb3J0IiA6ICIxODAwMCIsICJpZCIgOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgInNjeSIgOiAiYXV0byIsICJuZXQiIDogInJhdyIsICJ0eXBlIiA6ICJub25lIiB9
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.212:8080#[🇳🇱]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118#[🇨🇦]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#[🇸🇬]t.me/ConfigsHub
