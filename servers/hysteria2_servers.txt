@@ -1,2 +1,4 @@
 hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000/?obfs=salamander&obfs-password=b42d90fa667942aebc734d60&sni=hy2-au2.whuiy.xyz#@EstekhrajConfigbot-%20Code:ndix1wd
+hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9#@EstekhrajConfigbot-%20Code:eyfekiy
 hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=152.32.254.68#@EstekhrajConfigbot-%20Code:8ykrhr0
+hysteria2://vpNJEY@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#@EstekhrajConfigbot-%20Code:l7cvnxs
