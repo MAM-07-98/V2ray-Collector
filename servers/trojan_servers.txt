@@ -1,4 +1,6 @@
 trojan://607b0b8b84b34c30d28be76fd6be439d@tyy129.magiclampcloud.com:59443?type=tcp#[🇨🇳]t.me/ConfigsHub
 trojan://970cff306f67f10cb3aa6cad2f73c2e2@ja262.magiclampcloud.cn:59443?allowInsecure=0&sni=ja262.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
-trojan://humanity@172.64.152.23:443?security=tls&sni=www.calmlunch.com&type=ws&host=www.calmlunch.com&path=%2Fassignment#[🇺🇸]t.me/ConfigsHub
+trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?type=tcp&security=tls&sni=e2295065d9dfa0c4.valfena.ir#[🇩🇪]t.me/ConfigsHub
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@90.98.0.5:443?path=%2F&security=tls&insecure=1&host=ax1oq5um3jgo.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#[🇺🇸]t.me/ConfigsHub
+trojan://zvRKizLDqZZZ%2BBIwkIua50o%2BBQ3w2OLzk1tXIaGTjwk%3D@178.105.168.171:2123?security=reality&pbk=GrJwMyeMU8CZEilo0M6lMzhilPVRSBxxNKzc6R69LDo&headerType=none&fp=chrome&spx=%2F85c377fbb92434d&type=tcp&sni=stg-ru-images.shop.samsung.com&sid=45904750#[🇩🇪]t.me/ConfigsHub
+trojan://zvRKizLDqZZZ%2BBIwkIua50o%2BBQ3w2OLzk1tXIaGTjwk%3D@lm10.ehsanazizi-speed-server.com:2127?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=lm10.ehsanazizi-speed-server.com#[🇩🇪]t.me/ConfigsHub
