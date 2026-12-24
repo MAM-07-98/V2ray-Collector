@@ -1,3 +1,4 @@
 trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?security=tls&sni=space.byu.id.yxls.eu.cc&insecure=0&allowInsecure=0&type=ws&host=space.byu.id.yxls.eu.cc&path=%2Fus-gllc@ThePackageCom#[🇺🇸]t.me/ConfigsHub
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?sni=zhilegelian444.bpca2026.top&allowInsecure=1#[🇹🇼]t.me/ConfigsHub
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#[🇺🇸]t.me/ConfigsHub
 trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast1.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=vtroafjf5knx.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#[🇺🇸]t.me/ConfigsHub
