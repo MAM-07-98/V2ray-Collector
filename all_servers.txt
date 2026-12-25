@@ -1,3 +1,5 @@
+trojan://humanity@188.114.98.0:443?security=tls&sni=www.creationlong.org&type=ws&host=www.creationlong.org&path=%2Fassignment#[🇨🇦]t.me/ConfigsHub
+vmess://eyJhZGQiOiI0NS4zMi41Ny4xMTgiLCJhaWQiOiIwIiwiaWQiOiIzNWI4OTgzMi0wYTdjLTQ4ZGQtOGQxYy1hMjg5MWI1MjIxOTUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiNDQzMyIsInBzIjoiW/Cfh6/wn4e1XXQubWUvQ29uZmlnc0h1YiIsInNjeSI6ImF1dG8iLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIifQ==
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.63:19999#[🇨🇭]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.92.58.36:19999#[🇫🇷]t.me/ConfigsHub
 vless://1d00151e-a3c7-479a-877a-0aac4011c6cb@51.24.252.205:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dsizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&allowInsecure=0&sni=aws94-bffb.ir-learn.com#[🇬🇧]t.me/ConfigsHub
@@ -116,5 +118,3 @@ ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ%3D%3D@82.38.31.220:8
 vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:7443?security=reality&encryption=none&pbk=PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pilot.shtora-vpn.com&sid=49ca80eadf19f50d#[🇲🇩]t.me/ConfigsHub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.190.118:19999#[🇬🇧]t.me/ConfigsHub
 vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@48.102.35.157:8443?security=reality&encryption=none&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tradingview.com&sid=8f3c6e2a1b5d4f09#[🇺🇸]t.me/ConfigsHub
-vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@fi2.relayhub.icu:8443?mode=packet-up&path=%2Fconnect&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=fi2.relayhub.icu&fp=chrome&type=xhttp&allowInsecure=0&sni=fi2.relayhub.icu#[🇫🇮]t.me/ConfigsHub
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.93.1:22224?encryption=none&security=none&type=tcp#[🇫🇷]t.me/ConfigsHub
