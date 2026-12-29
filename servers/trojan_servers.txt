@@ -1,1 +1,0 @@
-trojan://CiK7coMJSTGbfhRFYJGCDJQM@eu1.px.enzonic.com:21402?sni=eu1.px.enzonic.com&alpn=h2%2Chttp%2F1.1#[🇫🇷]t.me/ConfigsHub
