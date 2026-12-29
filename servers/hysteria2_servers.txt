@@ -1,2 +1,5 @@
 hysteria2://NL2026hy@147.45.149.88:8443?sni=nl.nobelchat.ru&path=%2f&obfs=salamander&obfs-password=SalamanderNL2026#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:3p56znc
 hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:ok2e8ys
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?sni=api.push.apple.com&insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:vfobt8d
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com&path=%2F#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:jvxd9ac
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751?sni=api.push.apple.com&insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:b1bkhj1
