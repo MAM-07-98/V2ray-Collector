@@ -1,3 +1,2 @@
 trojan://1c4a6290-0462-11f2-8e88-1239d0255272@singapore.howdyvpn.com:443?type=tcp&security=tls&headerType=none&fp=chrome&insecure=1&allowInsecure=1#[🇸🇬]t.me/ConfigsHub
 trojan://UX82473651@45.135.228.80:443?fp=chrome&security=tls&sni=faithful-lemming.otter826.click&type=tcp#[🇸🇬]t.me/ConfigsHub
-trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click&fp=&type=tcp#[🇸🇬]t.me/ConfigsHub
