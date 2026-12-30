@@ -1,1 +1,0 @@
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&security=tls&sni=api.push.apple.com#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:azyt3b5
