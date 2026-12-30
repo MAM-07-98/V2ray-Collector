@@ -1,3 +1,4 @@
+hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?sni=31.76.27.151&obfs=salamander&obfs-password=141bykif4148rtll#[🇩🇪]t.me/ConfigsHub
 hysteria2://NL2026hy@147.45.149.88:8443?obfs=salamander&obfs-password=SalamanderNL2026&sni=nl.nobelchat.ru#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:x2xj8qb
 hysteria2://NL2026hy@147.45.149.88:8443?security=tls&obfs=salamander&obfs-password=SalamanderNL2026&insecure=0&sni=nl.nobelchat.ru#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:6ewi8ur
 hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:4b7fq98
