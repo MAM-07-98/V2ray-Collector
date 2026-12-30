@@ -1,2 +1,1 @@
 trojan://UX82473651@45.135.228.80:443?allowInsecure=0&sni=faithful-lemming.otter826.click#[🇸🇬]t.me/ConfigsHub
-trojan://humanity@172.64.152.23:443?security=tls&sni=www.calmlunch.com&type=ws&host=www.calmlunch.com&path=%2Fassignment#[🇺🇸]t.me/ConfigsHub
