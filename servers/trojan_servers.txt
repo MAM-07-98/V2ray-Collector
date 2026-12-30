@@ -1,3 +1,4 @@
-trojan://0c075281-23c1-4e73-b52f-86e6991a537c@178.105.105.182:8443?host=k5acb.jtpy.bwj.8g.edush.ccwu.cc&path=%2Fpg%2Fli8571-f86256e9bb5299f2&sni=k5acb.jtpy.bwj.8g.edush.ccwu.cc&type=ws#[🇩🇪]t.me/ConfigsHub
+trojan://1c4a6290-0462-11f2-8e88-1239d0255272@singapore.howdyvpn.com:443?type=tcp&security=tls&headerType=none&fp=chrome&insecure=1&allowInsecure=1#[🇸🇬]t.me/ConfigsHub
+trojan://UX82473651@45.135.228.80:443?fp=chrome&security=tls&sni=faithful-lemming.otter826.click&type=tcp#[🇸🇬]t.me/ConfigsHub
 trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click&fp=&type=tcp#[🇸🇬]t.me/ConfigsHub
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#[🇸🇬]t.me/ConfigsHub
