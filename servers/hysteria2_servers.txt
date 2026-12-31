@@ -1,0 +1,2 @@
+hysteria2://NL2026hy@147.45.149.88:8443?sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:pi3p0w8
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751/?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:hcnk0sj
