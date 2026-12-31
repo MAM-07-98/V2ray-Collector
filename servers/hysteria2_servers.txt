@@ -14,4 +14,3 @@ hysteria2://vpnjeY@#%F0%9F%8C%8D254668%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%
 hysteria2://vpnjeY@179.61.138.145:36264?obfs=salamander&obfs-password=Telegram@vpnjey&sni=de2.jey.cc.cd#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:e6quiiz
 hysteria2://vpnjeY@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram%40vpnjey#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:ms90f0g
 hysteria2://vpnjeY@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram%40vpnjey#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:qsgh3xu
-hysteria2://vpnjeY@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:shtlzjl
