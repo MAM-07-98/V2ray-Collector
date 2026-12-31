@@ -10,6 +10,7 @@ hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751/?insecure=1&o
 hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751?sni=api.push.apple.com&insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:5qqe04z
 hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.237.120:47751?insecure=1&sni=api.push.apple.com&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:bwsos9b
 hysteria2://vn6ur865fuguzrhm@156.231.116.252:10646?obfs=salamander&obfs-password=bstvav34c52yyiry&sni=156.231.116.252#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:wo6fnoi
+hysteria2://vn6ur865fuguzrhm@156.231.116.252:10646?obfs=salamander&obfs-password=bstvav34c52yyiry&sni=156.231.116.252#%F0%9F%87%AF%F0%9F%87%B5254686%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://vpnjeY@#%F0%9F%8C%8D254668%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://vpnjeY@179.61.138.145:36264?obfs=salamander&obfs-password=Telegram@vpnjey&sni=de2.jey.cc.cd#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:e6quiiz
 hysteria2://vpnjeY@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:shtlzjl
