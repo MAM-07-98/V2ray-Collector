@@ -1,4 +1,3 @@
-vless://0987e030-22bf-4f4a-a03c-bf0a1349eeb9@marvelsmovie.ir:80?encryption=none&host=aparat.com&path=%2Flanding-music&security=none&type=ws#[🇮🇷]t.me/ConfigsHub
 vless://09ae5f10-73fb-4e62-821e-1144226f104a@ttedehesh.fastshot.net:2083?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttedehesh.fastshot.net#[🇮🇷]t.me/ConfigsHub
 vless://09d70ddf-2793-4b0a-8a13-0a553381b25d@94.183.215.177:2052?encryption=none&host=&path=%2F&security=none&type=ws#[🇮🇷]t.me/ConfigsHub
 vless://0d0385bf-002a-409e-bcdb-71d5040e93a8@ttbdehesh.fastshot.net:2083?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttbdehesh.fastshot.net#[🇮🇷]t.me/ConfigsHub
@@ -8,7 +7,6 @@ vless://12c47506-a871-4f64-9394-1fa869a19623@10.15.176.114:8880?path=%2F&securit
 vless://198a8af7-db54-4b66-a6ab-634db84893c4@dl7.cacatoo.ir:443?encryption=none&security=tls&type=tcp&headerType=none&sni=dl7.cacatoo.ir&fp=firefox#[🇮🇷]t.me/ConfigsHub
 vless://198a8af7-db54-4b66-a6ab-634db84893c4@dl7.cacatoo.ir:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=dl7.cacatoo.ir#[🇮🇷]t.me/ConfigsHub
 vless://1d504c05-8712-4780-8528-8d213a0f6560@tsatryosh.fastshot.net:8443?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=tsatryosh.fastshot.net#[🇮🇷]t.me/ConfigsHub
-vless://1d5d272f-50ce-44b9-d3e4-95fc00000000@185.135.47.110:443?path=%2Fsync&security=tls&dialMode=Decoy222.auto.chatgpt.com&alpn=http%2F1.1&encryption=none&insecure=0&host=nahan-jypqzn.amirparsa13861.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=nahan-jypqzn.amirparsa13861.workers.dev#[🇩🇪]t.me/ConfigsHub
 vless://235f6567-04d8-4a52-8321-dfaf7ba87be8@iseri.ir:80?path=%2Fhlsd&security=&encryption=mlkem768x25519plus.native.0rtt.uK97MipP2BWhMNL5UWsb3C36vaXzXBZ51-e895rFgQ8&host=iseri.ir&type=ws#[🏁]t.me/ConfigsHub
 vless://27a626c4-06ad-453b-8bdb-fb93ab233976@tqaukyosh.fastshot.net:2096?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=tqaukyosh.fastshot.net#[🇮🇷]t.me/ConfigsHub
 vless://28390d28-39eb-41e6-aaf3-a6dba6c8ec1c@tsatryosh.fastshot.net:8443?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=tsatryosh.fastshot.net#[🇮🇷]t.me/ConfigsHub
@@ -45,8 +43,6 @@ vless://7b7f5625-eb06-41c0-8ce0-8c771efa0f17@ir2.foxmeosh.com:443?path=%2Fws%2F1
 vless://883e1f05-b451-431c-953f-739d5870b7ab@panel.mariox.ir:34025?encryption=none&extra=%7B%22mode%22%3A%22packet-up%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&host=&mode=packet-up&path=%2F&security=none&type=xhttp&x_padding_bytes=100-1000#[🇮🇷]t.me/ConfigsHub
 vless://8eebcd79-7cc8-4dcd-9a79-f17591ec25a5@46.38.142.73:443?mode=auto&pcs=610792abc1380f3fe53381ed3ba0c1a6a71a893755106d729b9d80e5930ae8be&security=tls&encryption=none&extra=%7B%22scMaxEachPostBytes%22%3A%2B1000000%2C%2B%22scMaxConcurrentPosts%22%3A%2B100%2C%2B%22scMinPostsIntervalMs%22%3A%2B30%2C%2B%22xPaddingBytes%22%3A%2B%22100-1000%22%2C%2B%22noGRPCHeader%22%3A%2Bfalse%2C%2B%22noSSEHeader%22%3A%2Bfalse%2C%2B%22xPaddingObfsMode%22%3A%2Bfalse%7D&insecure=1&host=cdn.gapfilm.org&fp=chrome&type=xhttp&allowInsecure=1&sni=cdn.gapfilm.org#[🇮🇷]t.me/ConfigsHub
 vless://904d2c61-2f00-4657-be56-68ad1e6a1385@tqaukyosh.fastshot.net:2096?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=tqaukyosh.fastshot.net#[🇮🇷]t.me/ConfigsHub
-vless://915482c6-a152-4511-868e-262ceca53cf2@arv4.parhamm1.ir:27838?path=%2Fmull-ch%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=arv4.parhamm1.ir&fp=chrome&type=ws&allowInsecure=0&sni=arv4.parhamm1.ir#[🇮🇷]t.me/ConfigsHub
-vless://915482c6-a152-4511-868e-262ceca53cf2@zir.parhamm1.ir:27838?path=%2Fmull-ca%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=zir.parhamm1.ir&fp=chrome&type=ws&allowInsecure=0&sni=zir.parhamm1.ir#[🇮🇷]t.me/ConfigsHub
 vless://935630b3-72fc-4640-9c9e-dccf5e679f50@217.18.94.69:24431?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&host=panlyosh.sangjod.com&fp=chrome&type=ws&sni=panlyosh.sangjod.com#[🇮🇷]t.me/ConfigsHub
 vless://935630b3-72fc-4640-9c9e-dccf5e679f50@tsanlyosh.fastshot.net:2087?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=tsanlyosh.fastshot.net#[🇮🇷]t.me/ConfigsHub
 vless://962ed750-a11e-4cd2-8608-17f1f23d1f7d@e1.mhrnet.com:2082?path=%2F&security=none&encryption=none&host=tur.torvia.ir&type=ws#[🇦🇪]t.me/ConfigsHub
@@ -57,9 +53,11 @@ vless://a8bcbda0-7e61-4e59-be52-cf6f2b13f353@ttbfinhesh.fastshot.net:2087?path=%
 vless://ad1799da-d4c2-5ce5-4f16-f9c199dcd03b@tunasp.cksurge.ir:14012?vcn=Telegram.cos&pcs=9DACD9652ADC8120E09A0FF0788D10498BCFC64EA811D731555F634E0E9F8662&security=tls&alpn=h2%2Chttp%2F1.1%2Ch3&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=ultra.starzio.ir#[🇮🇷]t.me/ConfigsHub
 vless://b6306435-7a93-47d7-9f07-a54588cdb082@ttcdehesh.fastshot.net:2083?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttcdehesh.fastshot.net#[🇮🇷]t.me/ConfigsHub
 vless://ba1d4d7e-51a3-4817-ab24-487f5281b0bd@stu.musichubmel.ir:814?security=reality&encryption=none&pbk=nZ0X2ic09zXqGHSs4bMDh8czn8zRN4YfKgcWo8X4EBQ&headerType=none&fp=chrome&type=tcp&sni=stu.musichubmel.ir&sid=7e4500a424078900#[🇮🇷]t.me/ConfigsHub
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#[🇨🇦]t.me/ConfigsHub
 vless://c3fd89f7-813b-4a6c-ac20-a2da463d9d60@ttddehesh.fastshot.net:2083?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttddehesh.fastshot.net#[🇮🇷]t.me/ConfigsHub
 vless://cc63e900-75f4-4b39-84fb-e20c8e0dd780@ttcfinhesh.fastshot.net:2087?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttcfinhesh.fastshot.net#[🇮🇷]t.me/ConfigsHub
 vless://cf95ed4c-6469-46ed-b918-32682529e44f@nullnetwork.noxcard.cc:56445?security=none&encryption=none&headerType=none&type=tcp#[🇮🇷]t.me/ConfigsHub
+vless://dfa83db1-69d9-4555-a4dc-f0b5a92caecc@dns.fillpower.space:2042?alpn=h3%2Ch2%2Chttp%2F1.1&cs=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384&encryption=none&fp=chrome&host=&path=%2F&security=tls&sni=mona.fillpower.space&type=ws#[🇮🇷]t.me/ConfigsHub
 vless://e3b9e285-44ca-44b7-9704-7e65a5de74f6@ttafinhesh.fastshot.net:2087?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttafinhesh.fastshot.net#[🇮🇷]t.me/ConfigsHub
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.228.169:22222?encryption=none&security=none&type=tcp#[🇫🇷]t.me/ConfigsHub
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.228.169:22223?encryption=none&security=none&type=tcp#[🇫🇷]t.me/ConfigsHub
