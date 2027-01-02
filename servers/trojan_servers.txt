@@ -1,4 +1,3 @@
 trojan://0c075281-23c1-4e73-b52f-86e6991a537c@159.69.245.32:443?sni=gp3ws.wqky.2ap.ks.10081.cc.cd&type=ws&path=/pg/li8571-f86256e9bb5299f2&host=gp3ws.wqky.2ap.ks.10081.cc.cd#[🇩🇪]t.me/ConfigsHub
-trojan://0c075281-23c1-4e73-b52f-86e6991a537c@52.192.191.112:443?sni=yabvu.77x.xiu003.cc.cd&type=ws&path=/pg/li8571-f86256e9bb5299f2&host=yabvu.77x.xiu003.cc.cd#[🇯🇵]t.me/ConfigsHub
 trojan://d603e37661ee2d1@ip.feywebsite.ir:8443?mode=auto&path=%2F&security=tls&alpn=h2&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=sn3.asukasimp.com&fp=chrome&type=xhttp&allowInsecure=0&sni=sn3.asukasimp.com#[🇨🇦]t.me/ConfigsHub
 trojan://fc5ba91a-acd7-11ef-97e0-f23c9164ca5d@d098f85f-swkhs0-t917sa-12ach.cu.plebai.net:15229?allowInsecure=1#[🏁]t.me/ConfigsHub
