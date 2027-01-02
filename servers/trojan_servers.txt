@@ -4,3 +4,4 @@ trojan://9cccea7a-b6ab-11eb-a0fc-f23c913c8d2b@fb7c0049-swmcg0-sy443f-f1v1.cu.ple
 trojan://RLjzvEoGuP@94.182.155.11:8080?security=none&type=tcp&headerType=none#[🇮🇷]t.me/ConfigsHub
 trojan://c983a532-d8ee-4074-991c-c4a721178fdc@5993fece451100adc29d5bef753a5a13.v1.cac.node-is.green:42209?sni=ge.cacnord.bilibili.com&allowInsecure=1#[🇺🇸]t.me/ConfigsHub
 trojan://ce71384b-7966-4139-a2f5-5d2ef263afb3@2a6be886038db9a2ebf9795978a3a3ed.v1.cac.node-is.green:48836?sni=gl.cacnord.bilibili.com&allowInsecure=1#[🇺🇸]t.me/ConfigsHub
+trojan://humanity@188.114.98.0:443?security=tls&sni=www.creationlong.org&type=ws&host=www.creationlong.org&path=%2Fassignment#[🇨🇦]t.me/ConfigsHub
