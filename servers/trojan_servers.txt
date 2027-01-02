@@ -1,3 +1,4 @@
+trojan://0c075281-23c1-4e73-b52f-86e6991a537c@52.192.191.112:443?path=%2Fpg%2Fli8571-f86256e9bb5299f2&security=tls&insecure=0&host=yabvu.77x.xiu003.cc.cd&type=ws&allowInsecure=0&sni=yabvu.77x.xiu003.cc.cd#[🇯🇵]t.me/ConfigsHub
 trojan://7669a04d-a459-4c96-bc0e-fde51cb984f3@cn2.cdn.xfltd-cdn.top:12070?sni=cdn.alibaba.com&allowInsecure=1#[🏁]t.me/ConfigsHub
 trojan://9cccea7a-b6ab-11eb-a0fc-f23c913c8d2b@fb7c0049-swmcg0-sy443f-f1v1.cu.plebai.net:15229?allowInsecure=1#[🏁]t.me/ConfigsHub
 trojan://RLjzvEoGuP@94.182.155.11:8080?security=none&type=tcp&headerType=none#[🇮🇷]t.me/ConfigsHub
